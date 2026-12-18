@@ -1,0 +1,11 @@
+{
+  "name": "weather-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static weather app (HTML/CSS/vanilla JS) powered by the key-free Open-Meteo API",
+  "scripts": {
+    "start": "node tools/static-server.js 4003",
+    "test:api": "bash tests/api-check.sh"
+  },
+  "engines": { "node": ">=18" }
+}
